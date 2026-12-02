@@ -3,369 +3,360 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MUKOP Appliances | Pressure Cooker & Air Fryer Manufacturer</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
+    <title>MUKOP | Home Appliances - Pressure Cooker & Air Fryer</title>
+    <meta name="description" content="MUKOP specializes in high quality pressure cookers and air fryers, home kitchen appliances for global wholesale, OEM & ODM available.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#ff7823',
+                        dark: '#121417',
+                        metal: '#22272e',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
         }
-        :root{
-            --primary-color: #ff7823;
-            --primary-hover: #e6681c;
-            --dark-bg: #1a1d23;
-            --card-bg: #242830;
-            --text-light: #ffffff;
-            --text-gray: #cccccc;
-        }
-        body{
-            background-color: var(--dark-bg);
-            color: var(--text-light);
-            line-height: 1.6;
-        }
-        header{
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 20px 40px;
-            position: fixed;
-            width: 100%;
-            top:0;
-            z-index: 99;
-            background-color: rgba(26,29,35,0.92);
-        }
-        .logo{
-            font-size: 32px;
-            font-weight: bold;
-        }
-        .logo span{
-            color: var(--primary-color);
-        }
-        .btn{
-            padding: 12px 26px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            border: none;
-            cursor: pointer;
-        }
-        .btn-primary{
-            background-color: var(--primary-color);
-            color:#fff;
-        }
-        .btn-primary:hover{
-            background-color: var(--primary-hover);
-        }
-        .btn-outline{
-            background: transparent;
-            color:#fff;
-            border:1px solid #fff;
-        }
-        .btn-outline:hover{
-            border-color: var(--primary-color);
-            color: var(--primary-color);
-        }
-        .hero{
-            min-height: 100vh;
-            display:flex;
-            flex-direction: column;
-            justify-content: center;
-            padding: 0 40px;
-            padding-top:80px;
-        }
-        .hero h1{
-            font-size:78px;
-            line-height:1.1;
-            margin-bottom:24px;
-        }
-        .hero h1 span{
-            color: var(--primary-color);
-        }
-        .hero p{
-            font-size:22px;
-            color:var(--text-gray);
-            max-width:620px;
-            margin-bottom:36px;
-        }
-        .hero-buttons a{
-            margin-right:16px;
-            display:inline-block;
-        }
-        section{
-            padding:80px 40px;
-        }
-        .section-title{
-            text-align:center;
-            font-size:36px;
-            margin-bottom:50px;
-        }
-        .section-title span{
-            color: var(--primary-color);
-        }
-        .product-grid{
-            display:grid;
-            grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
-            gap:28px;
-            max-width:1400px;
-            margin:0 auto;
-        }
-        .card-hover{
-            background-color: var(--card-bg);
-            border-radius:14px;
-            padding:24px;
-            transition: 0.3s;
-        }
-        .card-hover:hover{
-            transform: translateY(-6px);
-            box-shadow: 0 10px 25px rgba(255,120,35,0.15);
-        }
-        .card-hover img{
-            width:100%;
-            height:220px;
-            object-fit:contain;
-            border-radius:8px;
-            background-color:rgba(255,255,255,0.04);
-            margin-bottom:18px;
-        }
-        .card-hover h3{
-            font-size:22px;
-            margin-bottom:12px;
-        }
-        .card-hover ul{
-            list-style:none;
-            margin-bottom:20px;
-        }
-        .card-hover li{
-            color:var(--text-gray);
-            margin-bottom:6px;
-        }
-        .card-hover li::before{
-            content:"✓ ";
-            color: var(--primary-color);
-            font-weight:bold;
-        }
-        .card-hover a{
-            color: var(--primary-color);
-            text-decoration:none;
-            font-weight:600;
-        }
-        .card-hover a:hover{
-            color: var(--primary-hover);
-        }
-        #contact{
-            max-width:700px;
-            margin:0 auto;
-        }
-        .form-item{
-            margin-bottom:20px;
-        }
-        label{
-            display:block;
-            margin-bottom:8px;
-        }
-        input, textarea{
-            width:100%;
-            padding:14px;
-            border-radius:6px;
-            border:none;
-            font-size:16px;
-        }
-        textarea{
-            min-height:140px;
-        }
-        footer{
-            text-align:center;
-            padding:30px;
-            color:var(--text-gray);
-            border-top:1px solid #333;
-        }
-        @media(max-width:768px){
-            header{padding:16px 20px;}
-            .hero h1{font-size:44px;}
-            .hero{padding:0 20px; padding-top:90px;}
-            section{padding:60px 20px;}
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 8px rgba(0,0,0,0.4); }
+            .card-hover { transition: all 0.3s ease; }
+            .card-hover:hover { transform: translateY(-6px); box-shadow: 0 12px 30px rgba(255,120,35,0.15); }
         }
     </style>
 </head>
-<body>
-    <header>
-        <div class="logo">MUKOP <span>Appliances</span></div>
-        <a href="#contact" class="btn btn-primary">Get Quote</a>
+<body class="bg-dark text-gray-100 font-sans">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-dark/90 backdrop-blur border-b border-gray-800">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">MUKOP <span class="text-primary">Appliances</span></a>
+            <nav class="hidden md:flex gap-8 text-sm">
+                <a href="#home" class="hover:text-primary transition">Home</a>
+                <a href="#products" class="hover:text-primary transition">Products</a>
+                <a href="#about" class="hover:text-primary transition">About Us</a>
+                <a href="#advantage" class="hover:text-primary transition">Advantages</a>
+                <a href="#contact" class="hover:text-primary transition">Inquiry</a>
+            </nav>
+            <a href="#contact" class="bg-primary px-5 py-2 rounded text-white text-sm font-medium hover:bg-[#e6681c] transition">Get Quote</a>
+        </div>
     </header>
 
-    <div class="hero">
-        <h1>Reliable Kitchen<br><span>Home Appliances</span></h1>
-        <p>Professional manufacturer of Pressure Cookers & Air Fryers. Support wholesale, OEM & ODM for global distributors.</p>
-        <div class="hero-buttons">
-            <a href="#products" class="btn btn-primary">View Products</a>
-            <a href="#contact" class="btn btn-outline">Send Inquiry</a>
-        </div>
-    </div>
-
-    <section id="products">
-        <h2 class="section-title">Our <span>Products</span></h2>
-        <div class="product-grid">
-            <!-- Air Fryer 1 -->
-            <div class="card-hover">
-                <img src="images/AF4LE01-A.webp" alt="Air Fryer AF4LE01-A">
-                <h3>Air Fryer AF4LE01-A</h3>
-                <ul>
-                    <li>Oil-free healthy cooking</li>
-                    <li>Compact 4L capacity</li>
-                    <li>Easy to clean</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Air Fryer 2 -->
-            <div class="card-hover">
-                <img src="images/AF6LE05.webp" alt="Air Fryer AF6LE05">
-                <h3>Air Fryer AF6LE05</h3>
-                <ul>
-                    <li>Digital control panel</li>
-                    <li>6L large capacity</li>
-                    <li>Stainless steel trim</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Air Fryer 3 -->
-            <div class="card-hover">
-                <img src="images/AF60E02.webp" alt="Air Fryer AF60E02">
-                <h3>Air Fryer AF60E02</h3>
-                <ul>
-                    <li>LED digital display</li>
-                    <li>Family size 6L</li>
-                    <li>Multiple preset menus</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Air Fryer 4 -->
-            <div class="card-hover">
-                <img src="images/DA-AF6LE06.webp" alt="Air Fryer DA-AF6LE06">
-                <h3>Air Fryer DA-AF6LE06</h3>
-                <ul>
-                    <li>Visible viewing window</li>
-                    <li>6L capacity</li>
-                    <li>Touch control</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Air Fryer 5 -->
-            <div class="card-hover">
-                <img src="images/DA-AF6LM04.webp" alt="Air Fryer DA-AF6LM04">
-                <h3>Air Fryer DA-AF6LM04</h3>
-                <ul>
-                    <li>Mechanical knob control</li>
-                    <li>6L large capacity</li>
-                    <li>Easy operation</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Air Fryer 6 -->
-            <div class="card-hover">
-                <img src="images/DA-AF6LM08.webp" alt="Air Fryer DA-AF6LM08">
-                <h3>Air Fryer DA-AF6LM08</h3>
-                <ul>
-                    <li>Mechanical control</li>
-                    <li>Large 6L basket</li>
-                    <li>Durable housing</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 1 -->
-            <div class="card-hover">
-                <img src="images/CD6-23.webp" alt="Pressure Cooker CD6-23">
-                <h3>Pressure Cooker CD6-23</h3>
-                <ul>
-                    <li>Multi cooking programs</li>
-                    <li>6L capacity</li>
-                    <li>Safety lock protection</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 2 -->
-            <div class="card-hover">
-                <img src="images/CD6-25.webp" alt="Pressure Cooker CD6-25">
-                <h3>Pressure Cooker CD6-25</h3>
-                <ul>
-                    <li>Stainless steel housing</li>
-                    <li>6L volume</li>
-                    <li>Digital panel</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 3 -->
-            <div class="card-hover">
-                <img src="images/CD6-A18.webp" alt="Pressure Cooker CD6-A18">
-                <h3>Pressure Cooker CD6-A18</h3>
-                <ul>
-                    <li>One-key operation</li>
-                    <li>6L family size</li>
-                    <li>Overheat protection</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 4 -->
-            <div class="card-hover">
-                <img src="images/CD7-A7.webp" alt="Pressure Cooker CD7-A7">
-                <h3>Pressure Cooker CD7-A7</h3>
-                <ul>
-                    <li>7L large capacity</li>
-                    <li>Multi safety system</li>
-                    <li>CE certified</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 5 -->
-            <div class="card-hover">
-                <img src="images/CD13-4.webp" alt="Pressure Cooker CD13-4">
-                <h3>Pressure Cooker CD13-4</h3>
-                <ul>
-                    <li>Premium stainless steel pot</li>
-                    <li>6L capacity</li>
-                    <li>Full safety protection</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
-            </div>
-            <!-- Pressure Cooker 6 -->
-            <div class="card-hover">
-                <img src="images/MD18-3.webp" alt="Pressure Cooker MD18-3">
-                <h3>Pressure Cooker MD18-3</h3>
-                <ul>
-                    <li>Mechanical control panel</li>
-                    <li>6L capacity</li>
-                    <li>Simple and reliable</li>
-                </ul>
-                <a href="#contact">Inquire for price →</a>
+    <!-- Hero Banner -->
+    <section id="home" class="relative min-h-[85vh] flex items-center bg-gradient-to-br from-metal to-dark overflow-hidden">
+        <div class="container mx-auto px-4 py-20">
+            <div class="max-w-2xl">
+                <h1 class="text-[clamp(2.5rem,5vw,4rem)] font-bold leading-tight text-shadow mb-6">
+                    Reliable Kitchen <span class="text-primary">Home Appliances</span>
+                </h1>
+                <p class="text-gray-300 text-lg md:text-xl mb-8">
+                    Professional manufacturer of Pressure Cookers & Air Fryers. Support wholesale, OEM & ODM for global distributors.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#products" class="bg-primary px-7 py-3 rounded font-medium hover:bg-[#e6681c] transition">View Products</a>
+                    <a href="#contact" class="border border-white/30 px-7 py-3 rounded font-medium hover:border-primary hover:text-primary transition">Send Inquiry</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="contact">
-        <h2 class="section-title">Send <span>Inquiry</span></h2>
-        <form>
-            <div class="form-item">
-                <label>Your Name</label>
-                <input type="text" name="name" required>
+    <!-- Product Category -->
+    <section id="products" class="py-20 bg-metal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Our Main Products</h2>
+                <p class="text-gray-400 max-w-xl mx-auto">Certified kitchen appliances for household and commercial use</p>
             </div>
-            <div class="form-item">
-                <label>Email</label>
-                <input type="email" name="email" required>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Air Fryer 1 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/AF4LE01-A.webp" alt="Air Fryer AF4LE01-A" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer AF4LE01-A</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Oil-free healthy cooking</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Compact 4L capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Easy to clean</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Air Fryer 2 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/AF6LE05.webp" alt="Air Fryer AF6LE05" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer AF6LE05</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Digital control panel</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L large capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Stainless steel trim</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Air Fryer 3 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/AF60E02.webp" alt="Air Fryer AF60E02" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer AF60E02</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>LED digital display</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Family size 6L</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Multiple preset menus</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Air Fryer 4 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/DA-AF6LE06.webp" alt="Air Fryer DA-AF6LE06" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer DA-AF6LE06</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Visible viewing window</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Touch control</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Air Fryer 5 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/DA-AF6LM04.webp" alt="Air Fryer DA-AF6LM04" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer DA-AF6LM04</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Mechanical knob control</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L large capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Easy operation</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Air Fryer 6 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/DA-AF6LM08.webp" alt="Air Fryer DA-AF6LM08" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Air Fryer DA-AF6LM08</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Mechanical control</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Large 6L basket</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Durable housing</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 1 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/CD6-23.webp" alt="Pressure Cooker CD6-23" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker CD6-23</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Multi cooking programs</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Safety lock protection</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 2 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/CD6-25.webp" alt="Pressure Cooker CD6-25" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker CD6-25</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Stainless steel housing</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L volume</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Digital panel</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 3 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/CD6-A18.webp" alt="Pressure Cooker CD6-A18" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker CD6-A18</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>One-key operation</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L family size</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Overheat protection</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 4 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/CD7-A7.webp" alt="Pressure Cooker CD7-A7" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker CD7-A7</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>7L large capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Multi safety system</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>CE certified</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 5 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/CD13-4.webp" alt="Pressure Cooker CD13-4" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker CD13-4</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Premium stainless steel pot</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Full safety protection</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+                <!-- Pressure Cooker 6 -->
+                <div class="bg-dark rounded-xl p-6 card-hover">
+                    <div class="mb-4">
+                        <img src="images/MD18-3.webp" alt="Pressure Cooker MD18-3" class="w-full h-56 object-contain rounded-lg bg-white/5">
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Pressure Cooker MD18-3</h3>
+                    <ul class="text-gray-400 space-y-1.5 mb-5 text-sm">
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Mechanical control panel</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>6L capacity</li>
+                        <li><i class="fa-solid fa-check text-primary mr-2"></i>Simple and reliable</li>
+                    </ul>
+                    <a href="#contact" class="text-primary inline-flex items-center gap-2 hover:gap-3 transition text-sm">Inquire for price <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
             </div>
-            <div class="form-item">
-                <label>Company</label>
-                <input type="text" name="company">
+        </div>
+    </section>
+    <!-- About Us -->
+    <section id="about" class="py-20 bg-dark">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">About MUKOP</h2>
+                    <p class="text-gray-400 mb-4">
+                        MUKOP is a professional kitchen appliance supplier focusing on pressure cookers and air fryers. We serve importers, distributors and online sellers all over the world.
+                    </p>
+                    <p class="text-gray-400 mb-6">
+                        We support flexible MOQ, custom logo, custom color box and product development. Strict quality control before shipment.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-3 py-1 border border-primary/40 rounded text-sm text-primary">OEM</span>
+                        <span class="px-3 py-1 border border-primary/40 rounded text-sm text-primary">ODM</span>
+                        <span class="px-3 py-1 border border-primary/40 rounded text-sm text-primary">B2B Wholesale</span>
+                        <span class="px-3 py-1 border border-primary/40 rounded text-sm text-primary">Global Shipping</span>
+                    </div>
+                </div>
+                <div class="bg-metal rounded-xl p-8">
+                    <div class="grid grid-cols-2 gap-6 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-primary">10+</div>
+                            <div class="text-gray-400 text-sm">Years Experience</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary">30+</div>
+                            <div class="text-gray-400 text-sm">Export Countries</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary">QC</div>
+                            <div class="text-gray-400 text-sm">Full Inspection</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-primary">24h</div>
+                            <div class="text-gray-400 text-sm">Quick Reply</div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="form-item">
-                <label>Message</label>
-                <textarea name="message" required placeholder="Tell us your quantity, target price and requirements..."></textarea>
-            </div>
-            <button class="btn btn-primary" type="submit">Submit Inquiry</button>
-        </form>
+        </div>
     </section>
 
-    <footer>
-        <p>© 2026 MUKOP Appliances. All rights reserved.</p>
+    <!-- Our Advantage -->
+    <section id="advantage" class="py-20 bg-metal">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-14">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Why Choose Us</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-dark p-6 rounded-lg card-hover">
+                    <i class="fa-solid fa-shield-halved text-primary text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Certified Quality</h4>
+                    <p class="text-gray-400 text-sm">Meet different market certification requirements.</p>
+                </div>
+                <div class="bg-dark p-6 rounded-lg card-hover">
+                    <i class="fa-solid fa-boxes-stacked text-primary text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Flexible MOQ</h4>
+                    <p class="text-gray-400 text-sm">Support small trial order for new buyers.</p>
+                </div>
+                <div class="bg-dark p-6 rounded-lg card-hover">
+                    <i class="fa-solid fa-palette text-primary text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">Custom Service</h4>
+                    <p class="text-gray-400 text-sm">Logo, package, function customization.</p>
+                </div>
+                <div class="bg-dark p-6 rounded-lg card-hover">
+                    <i class="fa-solid fa-truck-fast text-primary text-2xl mb-4"></i>
+                    <h4 class="font-semibold mb-2">On-time Delivery</h4>
+                    <p class="text-gray-400 text-sm">Stable production & shipping schedule.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / Inquiry Form -->
+    <section id="contact" class="py-20 bg-dark">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6">Send Your Inquiry</h2>
+                    <p class="text-gray-400 mb-8">Tell us your requirement, we will reply you within 24 hours with quotation.</p>
+                    <div class="space-y-4 text-gray-300">
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-envelope text-primary text-xl w-6"></i>
+                            <span>sales@mukop.com</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-brands fa-whatsapp text-primary text-xl w-6"></i>
+                            <span>+86 138 0000 0000</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fa-solid fa-location-dot text-primary text-xl w-6"></i>
+                            <span>Guangdong, China</span>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                        <!-- ========= 这里后面替换成你自己Web3Forms的access_key ========= -->
+                        <input type="hidden" name="access_key" value="REPLACE_YOUR_WEB3FORMS_KEY">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <input type="text" name="name" required placeholder="Your Name" class="w-full bg-metal border border-gray-700 rounded px-4 py-3 focus:border-primary outline-none">
+                            <input type="email" name="email" required placeholder="Your Email" class="w-full bg-metal border border-gray-700 rounded px-4 py-3 focus:border-primary outline-none">
+                        </div>
+                        <select name="product" class="w-full bg-metal border border-gray-700 rounded px-4 py-3 focus:border-primary outline-none">
+                            <option value="">Select Product</option>
+                            <option value="pressure cooker">Electric Pressure Cooker</option>
+                            <option value="air fryer">Air Fryer</option>
+                            <option value="both">Both items</option>
+                            <option value="other">Other custom demand</option>
+                        </select>
+                        <textarea name="message" rows="4" placeholder="MOQ, target price, market, certification..." class="w-full bg-metal border border-gray-700 rounded px-4 py-3 focus:border-primary outline-none"></textarea>
+                        <button type="submit" class="w-full bg-primary py-3 rounded font-medium hover:bg-[#e6681c] transition">Submit Inquiry</button>
+                    </form>
+                    <p class="text-gray-500 text-xs mt-3">Note: Register Web3Forms to get your free access key to receive emails.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-10 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center text-gray-500 text-sm">
+            <p>© 2026 MUKOP Appliances. All rights reserved.</p>
+        </div>
     </footer>
 </body>
 </html>
